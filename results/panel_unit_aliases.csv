@@ -1,0 +1,163 @@
+﻿dhs_dta,analysis_unit_id,n_aliases,ucdp_aliases
+BFKR81FL.DTA,BF_2021_1,1,Boucle du Mouhoun region
+BFKR81FL.DTA,BF_2021_10,1,Nord region
+BFKR81FL.DTA,BF_2021_12,1,Sahel region
+BFKR81FL.DTA,BF_2021_13,1,Sud-Ouest region
+BFKR81FL.DTA,BF_2021_2,1,Cascades region
+BFKR81FL.DTA,BF_2021_3,1,Centre region
+BFKR81FL.DTA,BF_2021_4,1,Centre Est region
+BFKR81FL.DTA,BF_2021_5,1,Centre Nord region
+BFKR81FL.DTA,BF_2021_6,1,Centre Ouest region
+BFKR81FL.DTA,BF_2021_7,1,Centre Sud region
+BFKR81FL.DTA,BF_2021_8,1,Est region
+BFKR81FL.DTA,BF_2021_9,1,Hauts Bassins region
+CDKR61FL.DTA,CD_2013_1,3,Kinshasa city province; Kinshasa city region; Kinshasa province
+CDKR61FL.DTA,CD_2013_10,7,Bas-Uélé province; Haut Congo region; Haut-Uélé province; Haut-Zaïre region; Ituri province; Orientale province; Tshopo province
+CDKR61FL.DTA,CD_2013_11,2,Sud Kivu province; Sud Kivu region
+CDKR61FL.DTA,CD_2013_2,5,Bandundu province; Bandundu region; Kwango province; Kwilu province; Mai-Ndombe province
+CDKR61FL.DTA,CD_2013_3,4,Bas Congo province; Bas Congo region; Bas Zaïre region; Kongo Central province
+CDKR61FL.DTA,CD_2013_4,3,Tshuapa province; Équateur province; Équateur region
+CDKR61FL.DTA,CD_2013_5,4,Kasaï Occidental province; Kasaï Occidental region; Kasaï province; Kasaï-Central province
+CDKR61FL.DTA,CD_2013_6,4,Kasaï Oriental province; Kasaï Oriental region; Lomami province; Sankuru province
+CDKR61FL.DTA,CD_2013_7,7,Haut-Katanga province; Haut-Lomami province; Katanga province; Katanga region; Lualaba province; Shaba region; Tanganyika province
+CDKR61FL.DTA,CD_2013_8,2,Maniema province; Maniema region
+CDKR61FL.DTA,CD_2013_9,2,Nord Kivu province; Nord Kivu region
+CDKR81FL.dta,CD_2023_1,3,Kinshasa city province; Kinshasa city region; Kinshasa province
+CDKR81FL.dta,CD_2023_10,1,Tshuapa province
+CDKR81FL.dta,CD_2023_11,1,Tshopo province
+CDKR81FL.dta,CD_2023_12,1,Bas-Uélé province
+CDKR81FL.dta,CD_2023_13,1,Haut-Uélé province
+CDKR81FL.dta,CD_2023_14,1,Ituri province
+CDKR81FL.dta,CD_2023_15,2,Nord Kivu province; Nord Kivu region
+CDKR81FL.dta,CD_2023_16,2,Sud Kivu province; Sud Kivu region
+CDKR81FL.dta,CD_2023_17,2,Maniema province; Maniema region
+CDKR81FL.dta,CD_2023_18,1,Haut-Katanga province
+CDKR81FL.dta,CD_2023_19,1,Haut-Lomami province
+CDKR81FL.dta,CD_2023_2,4,Bas Congo province; Bas Congo region; Bas Zaïre region; Kongo Central province
+CDKR81FL.dta,CD_2023_20,1,Lualaba province
+CDKR81FL.dta,CD_2023_21,1,Tanganyika province
+CDKR81FL.dta,CD_2023_22,1,Lomami province
+CDKR81FL.dta,CD_2023_23,1,Sankuru province
+CDKR81FL.dta,CD_2023_24,1,Kasaï Oriental province
+CDKR81FL.dta,CD_2023_25,1,Kasaï province
+CDKR81FL.dta,CD_2023_26,1,Kasaï-Central province
+CDKR81FL.dta,CD_2023_3,1,Kwango province
+CDKR81FL.dta,CD_2023_4,1,Kwilu province
+CDKR81FL.dta,CD_2023_5,1,Mai-Ndombe province
+CDKR81FL.dta,CD_2023_6,1,Équateur province
+CMKR71FL.DTA,CM_2018_1,2,Adamaoua region; Amadaoua province
+CMKR71FL.DTA,CM_2018_11,2,South-West province; South-West region
+CMKR71FL.DTA,CM_2018_12,2,Centre province; Centre region
+CMKR71FL.DTA,CM_2018_2,2,Centre province; Centre region
+CMKR71FL.DTA,CM_2018_3,2,Littoral province; Littoral region
+CMKR71FL.DTA,CM_2018_5,2,Far North province; Far North region
+CMKR71FL.DTA,CM_2018_6,2,Littoral province; Littoral region
+CMKR71FL.DTA,CM_2018_7,1,North region
+CMKR71FL.DTA,CM_2018_8,2,North-West province; North-West region
+CMKR71FL.DTA,CM_2018_9,1,West region
+ETKR71FL.DTA,ET_2016_1,1,Tigray state
+ETKR71FL.DTA,ET_2016_10,1,Addis Ababa Chartered city
+ETKR71FL.DTA,ET_2016_11,2,Dire Dawa Chartered City state; Dire Dawa Chartered city
+ETKR71FL.DTA,ET_2016_2,1,Afar state
+ETKR71FL.DTA,ET_2016_3,1,Amhara state
+ETKR71FL.DTA,ET_2016_4,1,Oromiya state
+ETKR71FL.DTA,ET_2016_5,1,Somali state
+ETKR71FL.DTA,ET_2016_6,1,Benishangul-Gumuz state
+ETKR71FL.DTA,ET_2016_7,1,SNNP state
+ETKR71FL.DTA,ET_2016_8,1,Gambella state
+ETKR71FL.DTA,ET_2016_9,1,Harari state
+ETKR8AFL.dta,ET2024_SOUTH_GROUP,1,Central Ethiopia regional state; SNNP state; South Ethiopia regional state
+ETKR8AFL.dta,ET_2024_1,1,Tigray state
+ETKR8AFL.dta,ET_2024_12,1,Gambella state
+ETKR8AFL.dta,ET_2024_13,1,Harari state
+ETKR8AFL.dta,ET_2024_14,1,Addis Ababa Chartered city
+ETKR8AFL.dta,ET_2024_15,2,Dire Dawa Chartered City state; Dire Dawa Chartered city
+ETKR8AFL.dta,ET_2024_2,1,Afar state
+ETKR8AFL.dta,ET_2024_3,1,Amhara state
+ETKR8AFL.dta,ET_2024_4,1,Oromiya state
+ETKR8AFL.dta,ET_2024_5,1,Somali state
+ETKR8AFL.dta,ET_2024_6,1,Benishangul-Gumuz state
+KEKR8CFL.DTA,KE_2022_1,1,Mombasa county
+KEKR8CFL.DTA,KE_2022_10,1,Marsabit county
+KEKR8CFL.DTA,KE_2022_11,1,Isiolo county
+KEKR8CFL.DTA,KE_2022_12,1,Meru county
+KEKR8CFL.DTA,KE_2022_13,1,Tharaka-Nithi county
+KEKR8CFL.DTA,KE_2022_14,1,Embu county
+KEKR8CFL.DTA,KE_2022_15,1,Kitui county
+KEKR8CFL.DTA,KE_2022_16,1,Machakos county
+KEKR8CFL.DTA,KE_2022_17,1,Makueni county
+KEKR8CFL.DTA,KE_2022_18,1,Nyandarua county
+KEKR8CFL.DTA,KE_2022_19,1,Nyeri county
+KEKR8CFL.DTA,KE_2022_2,1,Kwale county
+KEKR8CFL.DTA,KE_2022_20,1,Kirinyaga county
+KEKR8CFL.DTA,KE_2022_21,1,Murang'a county
+KEKR8CFL.DTA,KE_2022_22,1,Kiambu county
+KEKR8CFL.DTA,KE_2022_23,1,Turkana county
+KEKR8CFL.DTA,KE_2022_24,1,West Pokot county
+KEKR8CFL.DTA,KE_2022_25,1,Samburu county
+KEKR8CFL.DTA,KE_2022_26,1,Trans Nzoia county
+KEKR8CFL.DTA,KE_2022_27,1,Uasin Gishu county
+KEKR8CFL.DTA,KE_2022_28,1,Elgeyo Marakwet county
+KEKR8CFL.DTA,KE_2022_29,1,Nandi county
+KEKR8CFL.DTA,KE_2022_3,1,Kilifi county
+KEKR8CFL.DTA,KE_2022_30,1,Baringo county
+KEKR8CFL.DTA,KE_2022_31,1,Laikipia county
+KEKR8CFL.DTA,KE_2022_32,1,Nakuru county
+KEKR8CFL.DTA,KE_2022_33,1,Narok county
+KEKR8CFL.DTA,KE_2022_34,1,Kajiado county
+KEKR8CFL.DTA,KE_2022_35,1,Kericho county
+KEKR8CFL.DTA,KE_2022_36,1,Bomet county
+KEKR8CFL.DTA,KE_2022_37,1,Kakamega county
+KEKR8CFL.DTA,KE_2022_38,1,Vihiga county
+KEKR8CFL.DTA,KE_2022_39,1,Bungoma county
+KEKR8CFL.DTA,KE_2022_4,1,Tana River county
+KEKR8CFL.DTA,KE_2022_40,1,Busia county
+KEKR8CFL.DTA,KE_2022_41,1,Siaya county
+KEKR8CFL.DTA,KE_2022_42,1,Kisumu county
+KEKR8CFL.DTA,KE_2022_43,1,Homa Bay county
+KEKR8CFL.DTA,KE_2022_44,1,Migori county
+KEKR8CFL.DTA,KE_2022_45,1,Kisii county
+KEKR8CFL.DTA,KE_2022_46,1,Nyamira county
+KEKR8CFL.DTA,KE_2022_47,1,Nairobi city county
+KEKR8CFL.DTA,KE_2022_5,1,Lamu county
+KEKR8CFL.DTA,KE_2022_6,1,Taita Taveta county
+KEKR8CFL.DTA,KE_2022_7,1,Garissa county
+KEKR8CFL.DTA,KE_2022_8,1,Wajir county
+KEKR8CFL.DTA,KE_2022_9,1,Mandera county
+MLKR7AFL.DTA,ML_2018_1,1,Kayes region
+MLKR7AFL.DTA,ML_2018_2,1,Koulikoro region
+MLKR7AFL.DTA,ML_2018_3,1,Sikasso region
+MLKR7AFL.DTA,ML_2018_4,1,Segou region
+MLKR7AFL.DTA,ML_2018_5,1,Mopti region
+MLKR7AFL.DTA,ML_2018_6,3,Taoudéni region; Timetrine region; Tombouctou region
+MLKR7AFL.DTA,ML_2018_7,2,Gao region; Ménaka region
+MLKR7AFL.DTA,ML_2018_8,1,Kidal region
+MLKR7AFL.DTA,ML_2018_9,1,Bamako region
+MLKR8AFL.dta,ML_2023_1,1,Kayes region
+MLKR8AFL.dta,ML_2023_10,2,Taoudéni region; Timetrine region
+MLKR8AFL.dta,ML_2023_11,1,Ménaka region
+MLKR8AFL.dta,ML_2023_2,1,Koulikoro region
+MLKR8AFL.dta,ML_2023_3,1,Sikasso region
+MLKR8AFL.dta,ML_2023_4,1,Segou region
+MLKR8AFL.dta,ML_2023_5,1,Mopti region
+MLKR8AFL.dta,ML_2023_6,1,Tombouctou region
+MLKR8AFL.dta,ML_2023_7,1,Gao region
+MLKR8AFL.dta,ML_2023_8,1,Kidal region
+MLKR8AFL.dta,ML_2023_9,1,Bamako region
+MZKR82FL.dta,MZ_2022_1,1,Niassa province
+MZKR82FL.dta,MZ_2022_10,1,Maputo province
+MZKR82FL.dta,MZ_2022_11,1,Maputo city province
+MZKR82FL.dta,MZ_2022_2,1,Cabo Delgado province
+MZKR82FL.dta,MZ_2022_3,1,Nampula province
+MZKR82FL.dta,MZ_2022_4,1,Zambézia province
+MZKR82FL.dta,MZ_2022_5,1,Tete province
+MZKR82FL.dta,MZ_2022_6,1,Manica province
+MZKR82FL.dta,MZ_2022_7,1,Sofala province
+MZKR82FL.dta,MZ_2022_8,1,Inhambane province
+MZKR82FL.dta,MZ_2022_9,1,Gaza province
+NGKR7BFL.DTA,NG_2018_1,7,Benue state; Federal Capital territory; Kogi state; Kwara state; Nasarawa state; Niger state; Plateau state
+NGKR7BFL.DTA,NG_2018_2,7,Adamawa state; Bauchi state; Borno state; Gombe state; Gongola state; Taraba state; Yobe state
+NGKR7BFL.DTA,NG_2018_3,7,Jigawa state; Kaduna state; Kano state; Katsina state; Kebbi state; Sokoto state; Zamfara state
+NGKR7BFL.DTA,NG_2018_4,5,Abia state; Anambra state; Ebonyi state; Enugu state; Imo state
+NGKR7BFL.DTA,NG_2018_5,6,Akwa Ibom state; Bayelsa state; Cross River state; Delta state; Edo state; Rivers state
+NGKR7BFL.DTA,NG_2018_6,6,Ekiti state; Lagos state; Ogun state; Ondo state; Osun state; Oyo state

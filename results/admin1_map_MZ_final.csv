@@ -1,0 +1,12 @@
+﻿dhs_dta,dhs_code,dhs_region_label,ucdp_adm1_raw,mapped_unit,analysis_unit_id,mapping_basis,admin_division_source_url,effective_year,verified_date,match_confidence,unmatched_flag,n_rows_dhs_unit,gate_window,ucdp_events_in_gate_window,exposure_risk_if_unmatched
+MZKR82FL.dta,1,niassa,Niassa province,niassa,MZ_2022_1,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,1089,"[2017,2022]",14,
+MZKR82FL.dta,2,cabo delgado,Cabo Delgado province,cabo delgado,MZ_2022_2,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,1236,"[2017,2022]",865,
+MZKR82FL.dta,3,nampula,Nampula province,nampula,MZ_2022_3,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,1224,"[2017,2022]",8,
+MZKR82FL.dta,4,zambézia,Zambézia province,zambézia,MZ_2022_4,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,764,"[2017,2022]",1,
+MZKR82FL.dta,5,tete,Tete province,tete,MZ_2022_5,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,878,"[2017,2022]",1,
+MZKR82FL.dta,6,manica,Manica province,manica,MZ_2022_6,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,1024,"[2017,2022]",0,
+MZKR82FL.dta,7,sofala,Sofala province,sofala,MZ_2022_7,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,930,"[2017,2022]",1,
+MZKR82FL.dta,8,inhambane,Inhambane province,inhambane,MZ_2022_8,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,549,"[2017,2022]",0,
+MZKR82FL.dta,9,gaza,Gaza province,gaza,MZ_2022_9,同名,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,677,"[2017,2022]",1,
+MZKR82FL.dta,10,maputo,Maputo province,maputo,MZ_2022_10,同名（Maputo 省，不含马普托市）,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,489,"[2017,2022]",0,
+MZKR82FL.dta,11,cidade de maputo,Maputo city province,cidade de maputo,MZ_2022_11,同名（马普托市，与 Maputo 省分开）,https://en.wikipedia.org/wiki/Provinces_of_Mozambique,1986-（11 省制）,2026-12-09,exact_name,,429,"[2017,2022]",0,

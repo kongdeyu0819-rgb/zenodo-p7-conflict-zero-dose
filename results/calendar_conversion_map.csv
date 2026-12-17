@@ -1,0 +1,7 @@
+﻿dta_filename,official_year,b3_calendar,b3_offset_months,method,sensitivity,note
+ETKR41FL.DTA,2000,ethiopian,92,CMC+92 近似转公历（DHS 官方口径）,±1 月暴露窗口边界敏感性,无公历备用变量检出
+ETKR51FL.DTA,2005,ethiopian,92,CMC+92 近似转公历（DHS 官方口径）,±1 月暴露窗口边界敏感性,无公历备用变量检出
+ETKR61FL.DTA,2011,ethiopian,92,CMC+92 近似转公历（DHS 官方口径）,±1 月暴露窗口边界敏感性,无公历备用变量检出
+ETKR71FL.DTA,2016,ethiopian,92,CMC+92 近似转公历（DHS 官方口径）,±1 月暴露窗口边界敏感性,无公历备用变量检出
+ETKR81FL.DTA,2019,ethiopian,92,CMC+92 近似转公历（DHS 官方口径）,±1 月暴露窗口边界敏感性,无公历备用变量检出
+ETKR8AFL.dta,2024-25,gregorian,0,已是公历，不换算,无需,v007 即公历

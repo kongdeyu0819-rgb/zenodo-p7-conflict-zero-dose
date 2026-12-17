@@ -1,0 +1,2 @@
+test,chi2_obs,df,p_analytic,p_wcb,B,B_valid,boot_q50,boot_q95,note
+单元级聚类 lead 联合 Wald（12 df，前趋势）,58.9298468247293,12,3.5346533567893e-08,0.260869565217391,299,299,43.2887265233642,96.7610463889382,细胞级等价模型；单元层 Rademacher 权重；restricted null 去掉 12 个 lead

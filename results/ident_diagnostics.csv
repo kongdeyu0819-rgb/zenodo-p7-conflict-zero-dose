@@ -1,0 +1,6 @@
+spec,n_obs,n_units,n_bym,n_cells,n_psu_clusters,n_coef_aliased,n_covars_expected,fe_rank_expected,cond_number_demeaned,max_abs_pairwise_corr,r2_within
+event_study,,166,155,4429,8041,,33,320,2.95896189470239,0.386572894600322,
+did_main,63877,166,155,4429,8041,0,9,320,,,0.258183304240811
+did_main_unitcl,63877,166,155,4429,8041,0,9,320,,,0.258183304240811
+dose_categorical,63877,166,155,4429,8041,0,12,320,,,0.258225242318079
+dose_linear,63877,166,155,4429,8041,0,9,320,,,0.25822342567193

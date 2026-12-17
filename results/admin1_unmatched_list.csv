@@ -1,0 +1,78 @@
+﻿cc,dhs_dta,dhs_code,dhs_region_label,ucdp_adm1_raw,unmatched_flag,reason,n_rows_dhs_unit,gate_window,ucdp_events_in_gate_window,exposure_risk
+BF,BFKR81FL.DTA,11,plateau central,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,1028,"[2016,2021]",0,HIGH
+BF,BFKR81FL.DTA,,(n/a),Bankui region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Djôrô region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Goulmou region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Guiriko region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Kuilsé region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Liptako region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Nakambé region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Sirba region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Soum region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Sourou region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Tannounyan region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Tapoa region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),Yaadga region,UCDP_UNMATCHED_ERA,2025 年 17 区改革新名，GED 中仅 2025 年有事件，落不进 2021 波窗口,,"[2016,2021]",0,LOW
+BF,BFKR81FL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2016,2021]",10,LOW
+CM,CMKR71FL.DTA,4,east,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,1003,"[2013,2018]",0,LOW
+CM,CMKR71FL.DTA,10,south,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,928,"[2013,2018]",0,LOW
+CM,CMKR71FL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2013,2018]",3,LOW
+CD,CDKR61FL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2008,2013]",10,LOW
+CD,CDKR81FL.dta,7,nord ubangi,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,880,"[2018,2023]",0,HIGH
+CD,CDKR81FL.dta,8,sud ubangi,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,1206,"[2018,2023]",0,HIGH
+CD,CDKR81FL.dta,9,mongala,(none),DHS_UNMATCHED_NO_UCDP_UNIT,该 DHS 单元在 GED 26.1 无对应 adm1 单元；暴露按 0 处理,1018,"[2018,2023]",0,HIGH
+CD,CDKR81FL.dta,,(n/a),Bandundu province,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆为 Kwango/Kwilu/Mai-Ndombe，无法落到单一新省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Bandundu region,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆分，无法落到单一新省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Haut Congo region,UCDP_UNMATCHED_ERA,过渡期旧省名（=Orientale，2015 废止），已拆分,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Haut-Zaïre region,UCDP_UNMATCHED_ERA,扎伊尔时期旧省（=Orientale，2015 废止），已拆分,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Kasaï Occidental province,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆为 Kasaï/Kasaï-Central,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Kasaï Occidental region,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆分,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Kasaï Oriental region,UCDP_UNMATCHED_ERA,旧省（旧大区，2015 废止），已拆为 Kasaï-Oriental/Lomami/Sankuru,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Katanga province,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆为 4 省，无法落到单一新省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Katanga region,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆分，无法落到单一新省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Orientale province,UCDP_UNMATCHED_ERA,旧省（2015 废止），已拆为 4 省，无法落到单一新省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Shaba region,UCDP_UNMATCHED_ERA,扎伊尔时期旧省（=Katanga，2015 废止），已拆分,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),Équateur region,UCDP_UNMATCHED_ERA,旧省（旧大区，2015 废止），已拆为 5 省,,"[2018,2023]",0,LOW
+CD,CDKR81FL.dta,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2018,2023]",10,LOW
+ET,ETKR71FL.DTA,,(n/a),Bale province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Begemder province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Central Ethiopia regional state,UCDP_UNMATCHED_ERA,2023 年新设州，2016 波窗口内不存在,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Eritrea province,UCDP_UNMATCHED_ERA,1993 年前属埃塞，现为厄立特里亚，非本样本地区,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Gamu-Gofa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Gojjam province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Hararghe province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Illubabor province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Kaffa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Shewa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Sidamo province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),South Ethiopia regional state,UCDP_UNMATCHED_ERA,2023 年新设州，2016 波窗口内不存在,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Tigray province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Welega province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),Wollo province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2011,2016]",0,LOW
+ET,ETKR71FL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2011,2016]",1,LOW
+ET,ETKR8AFL.dta,,(n/a),Bale province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Begemder province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Eritrea province,UCDP_UNMATCHED_ERA,1993 年前属埃塞，现为厄立特里亚，非本样本地区,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Gamu-Gofa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Gojjam province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Hararghe province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Illubabor province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Kaffa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Shewa province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Sidamo province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Tigray province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Welega province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),Wollo province,UCDP_UNMATCHED_ERA,1993 年前旧省名（省制已废止），GED 中事件均早于任一波次窗口,,"[2019,2024]",0,LOW
+ET,ETKR8AFL.dta,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2019,2024]",17,LOW
+KE,KEKR8CFL.DTA,,(n/a),Central province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，2013 后废止；事件均在 2013 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Coast province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2013 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Eastern province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2012 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Nairobi province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2012 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),North Eastern province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2013 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Nyanza province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2008 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Rift Valley province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2013 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),Western province,UCDP_UNMATCHED_ERA,2013 年郡制改革前旧省，事件均在 2008 前,,"[2017,2022]",0,LOW
+KE,KEKR8CFL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2017,2022]",15,LOW
+ML,MLKR7AFL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2013,2018]",22,LOW
+ML,MLKR8AFL.dta,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2018,2023]",52,LOW
+NG,NGKR7BFL.DTA,,(n/a),(adm_1 为空),UCDP_UNMATCHED_BLANK,GED adm_1 为空，无法归属任何分析单元,,"[2013,2018]",9,LOW

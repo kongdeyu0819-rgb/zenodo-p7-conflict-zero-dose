@@ -1,0 +1,32 @@
+﻿var_name,source,role,definition,coding,harmonization,calendar_rule,verified_in_11_waves,note,script_or_result
+h3,DHS KR,主结局：zero-dose（DTP1 未接种）,儿童是否曾接种 DTP1（百白破第 1 剂）,0=否；1=是（卡上有接种日期）；2=是（母亲报告）；3=是（卡上有接种标记）；8=不知道；9=缺失,接种=1/2/3；0=未接种；8/9 置缺失。zero_dose = 1{接种=0}，仅在 0/1/2/3 上定义,与出生日期无关，不受历法影响,11/11 波次均有（label=received dpt 1）,主结局唯一口径；DTP1=h3（不是 h1，h1 是是否有健康卡）,scripts/06_kr_field_audit_multi.R
+h2,DHS KR,次结局 / 严格口径组成,儿童是否曾接种 BCG,同上编码,同上规则；与 h3、h9 组合构成严格 zero-dose,同 h3,11/11 波次均有（label=received bcg）,BCG=h2（不是 h0，h0 是脊灰 0 剂）,scripts/06_kr_field_audit_multi.R
+h9,DHS KR,次结局 / 严格口径组成,儿童是否曾接种麻疹第 1 剂（含 MR/MMR 首剂）,同上编码,同上规则；严格 zero-dose = h2=0 且 h3=0 且 h9=0,同 h3,11/11 波次均有（label=received measles 1）,麻疹=h9（不是 h4，h4 是脊灰 1 剂）,scripts/06_kr_field_audit_multi.R
+h7,DHS KR,剂量反应 / 稳健性,儿童是否完成 DTP3,同上编码,同上规则；用于「接种进度」剂量反应与稳健性，不进主结局,同 h3,11/11 波次均有（label=received dpt 3）,DTP3=h7（不是 h3）,scripts/06_kr_field_audit_multi.R
+v024,DHS KR,暴露连接键（admin1）,调查时的行政 1 级单位（地区/州/省/郡）,两位数字码，含义随国家与波次变化（见 dhs_v024_labels.csv）,经 results/admin1_map_<CC>_final.csv 映射为 analysis_unit_id；未匹配单元单列、不硬凑,不涉及历法,11/11 波次均有（3 个 1987-89 老波次缺，已剔出主样本）,绝不用 GPS 替代；口径固定为 v024 × 月,scripts/14_admin1_map_final.py
+b3,DHS KR,儿童出生时间（面板对齐 / 月龄）,儿童出生月份，CMC（Century Month Code，1900 年 1 月=1）,整数 CMC（约 1100–1400 区间）,公历 CMC -> 年月：year=1900+(b3-1)//12，month=(b3-1)%12+1,埃塞老波次（ETKR41/51/61/71/81）为埃塞历 CMC，按 CMC+92 月近似转公历；ETKR8A 已是公历不换算；严禁对埃塞历变量一刀切 +8 年,11/11 波次均有（label=date of birth (cmc)）,埃塞老波次的 b3 是埃塞历 CMC，直接当年月会整体偏早约 7-8 年；必须按 +92 月换算后再对 UCDP 公历年月,results/calendar_conversion_map.csv
+v008,DHS KR,访谈时间（回溯窗口终点）,访谈日期，CMC,整数 CMC,同 b3 的 CMC 换算规则,埃塞老波次（ETKR41/51/61/71/81）为埃塞历 CMC，按 CMC+92 月近似转公历；ETKR8A 已是公历不换算；严禁对埃塞历变量一刀切 +8 年；用于界定暴露窗口终点,11/11 波次均有（label=date of interview (cmc)）,v008 与 b3 同属一个历法，互相校验验不出跨历法偏移（v1 的错误就在此）,results/survey_year_map.csv
+v007,DHS KR,调查年（仅作核对）,访谈年份,两位数或四位数年份,仅用于与官方调查年交叉核对；主样本年以 survey_year_map.csv 的 official_survey_year 为准,埃塞老波次（ETKR41/51/61/71/81）为埃塞历 CMC，按 CMC+92 月近似转公历；ETKR8A 已是公历不换算；严禁对埃塞历变量一刀切 +8 年,11/11 波次均有,埃塞老波次 v007 比官方公历年低 7-8 年（埃塞历），不得直接用,scripts/08_year_map.py
+v006,DHS KR,CD2013 月龄计算辅助,访谈月份（1-12）,1-12,与 v007、b1、b2 组合算精确月龄,埃塞波次同样受历法影响（月份序不变）,11/11 波次均有,仅 CDKR61 缺 b19 时使用,scripts/15_var_presence.R
+b1,DHS KR,CD2013 月龄计算辅助,儿童出生月份,1-12,精确月龄 = (v007-b2)*12 + (v006-b1),同 v006,11/11 波次均有,,scripts/15_var_presence.R
+b2,DHS KR,CD2013 月龄计算辅助,儿童出生年份,四位数年份,同上,埃塞老波次为埃塞历年,11/11 波次均有,,scripts/15_var_presence.R
+b19,DHS KR,儿童月龄（协变量 / 样本限定）,儿童当前月龄（月）,0-59,缺失时用 v008-b3 或 (v007-b2)*12+(v006-b1) 计算,受历法影响（同 b3）,10/11 波次有；**CDKR61（刚果金 2013-14）缺 b19**,CD2013 用 (v007-b2)*12+(v006-b1) 计算，实测范围 0-59、无缺失、与 v008-b3 完全一致（最大差 0 月）；其余波次原生 b19 与 v008-b3 最大差 2 个月，故统一口径采用 v008-b3（跨波一致）,scripts/15_var_presence.R
+v005,DHS KR,抽样权重,"妇女样本权重 × 1,000,000",整数,"除以 1,000,000 后使用",不涉及,11/11 波次均有,主估计报加权与不加权两版（换设定稳健性之一）,scripts/15_var_presence.R
+v021,DHS KR,聚类层级（PSU）,初级抽样单元,整数码,聚类稳健标准误的聚类变量；聚类层级与有效聚类数须如实报,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v022,DHS KR,分层,样本层（stratum）,整数码,用于固定效应/加权分层设定,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v025,DHS KR,协变量,城乡居住地,1=城市；2=农村,重编码为 urban=1{v025==1},不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v190,DHS KR,协变量,家庭财富五分位指数,1=最穷 … 5=最富,作为有序协变量或四分位哑变量,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v106,DHS KR,协变量,母亲最高教育程度,0=无；1=小学；2=中学；3=高等教育,有序协变量,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v501,DHS KR,协变量,母亲婚姻状况,1=从未结婚；2=已婚；3=同居；4=丧偶；5=离婚；6=分居,重编码为 married/partner 哑变量,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+v013,DHS KR,协变量,母亲年龄组（5 岁一组）,1=<20 … 7=45-49,有序或哑变量,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+b4,DHS KR,协变量,儿童性别,1=男；2=女,male=1{b4==1},不涉及,11/11 波次均有,,scripts/15_var_presence.R
+b5,DHS KR,样本限定,儿童是否存活,1=存活；0=已死亡,主分析限定 b5==1（接种记录仅对存活儿童有意义）,不涉及,11/11 波次均有,,scripts/15_var_presence.R
+country,UCDP GED 26.1,国家筛选（精确匹配）,事件所在国国名,字符串，如 'DR Congo (Zaire)',**精确全等匹配**，禁子串（旧版 'Niger' 吞 'Nigeria'、'mali' 吞 'Somalia'）,不涉及,"46 国全表 417,968 事件",旧子串版仅留痕：ucdp_gate_check_v1_substring_留痕.csv,scripts/03b_ucdp_exact_and_country_gate.py
+code_status,UCDP GED 26.1,版本筛选,事件质量标记,Clear / Candidate,只用 Clear；本版本 Candidate=0,不涉及,"全表 Clear=417,968",,scripts/03_ucdp_gate_check.py
+adm_1,UCDP GED 26.1,暴露连接键,事件所在行政 1 级单位名,字符串（含新旧省名/拼写变体）,经 admin1_map_<CC>_final.csv 落到 analysis_unit_id；空值单列不可归属,不涉及,Clear 事件中 adm_1 非空 39.7 万条,GED CSV 为 latin-1 打开的 UTF-8，已统一 re-decode,scripts/14_admin1_map_final.py
+date_start,UCDP GED 26.1,暴露时间,事件开始日期,YYYY-MM-DD,取年月作为暴露格；与 DHS 儿童出生月（b3，已转公历）对齐,公历,全表均有,,scripts/13_ucdp_adm1_by_year.py
+year,UCDP GED 26.1,暴露时间（备用）,事件年份,整数,用于窗口内事件计数（纳入门与映射审计）,公历,全表均有,,scripts/14_admin1_map_final.py
+type_of_violence,UCDP GED 26.1,暴露定义（稳健性）,冲突类型,1=国家间/国家-反对派武装冲突；2=非国家冲突；3=单边暴力,主口径用全部 Clear 事件；稳健性分类型（如仅 1+3）,公历,全表均有,,scripts/13_ucdp_adm1_by_year.py
+best,UCDP GED 26.1,暴露强度（剂量反应）,冲突死亡人数最佳估计,整数（≥0）,与事件计数并列作剂量反应的第二暴露度量,公历,全表均有,,scripts/13_ucdp_adm1_by_year.py
+analysis_unit_id,派生（DHS v024 + 映射表）,面板单元,分析用 admin1 单元标识,形如 BF_2021_1；合并组形如 ET2024_SOUTH_GROUP,由 results/admin1_map_<CC>_final.csv 的 analysis_unit_id 定义；同一 id 即同一单元,不涉及,168 个分析单元 / 11 波次,ET2024 南部四码合并为一单元（UCDP 仅到 SNNP state 汇总）,scripts/14_admin1_map_final.py
+ym,派生,面板时间格,年月（yyyy-mm）,整数或字符串,由 UCDP date_start 生成；DHS 侧暴露窗口按儿童月龄回溯，边界需 0/+1/-1 月三套敏感性,全部换算为公历后生成,—,**±1 月敏感性为建面板后必跑项，不得只写计划**（主控 2026-12-09 §3.1）,待建面板脚本

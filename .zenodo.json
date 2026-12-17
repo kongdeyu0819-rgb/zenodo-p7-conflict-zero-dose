@@ -1,0 +1,45 @@
+{
+  "title": "Reproducibility package for: Conflict exposure and zero-dose immunisation among children in sub-Saharan Africa: an evidence audit",
+  "creators": [
+    {
+      "name": "Kong, Deyu",
+      "affiliation": "Wangjing Hospital, China Academy of Chinese Medical Sciences",
+      "orcid": "0009-0002-3621-5719"
+    },
+    {
+      "name": "Huang, Minghao",
+      "affiliation": "aSSIST University (Seoul School of Integrated Sciences and Technologies)",
+      "orcid": "0000-0001-9129-1744"
+    },
+    {
+      "name": "Dong, Jige",
+      "affiliation": "Wangjing Hospital, China Academy of Chinese Medical Sciences",
+      "orcid": "0009-0006-5606-8305"
+    }
+  ],
+  "description": "Analysis code and derived result tables for an evidence audit of conflict exposure and zero-dose immunisation among children in sub-Saharan Africa. The study links 11 Demographic and Health Surveys rounds from eight countries to georeferenced Uppsala Conflict Data Program events and uses fixed-effects models, event-study diagnostics, a minimum detectable effect calculation and wild cluster bootstrap inference. DHS microdata are not redistributed; the README documents how to request them from the DHS Program. Raw UCDP records are publicly available from the UCDP website and are not duplicated here. The package reports null, imprecise and exploratory results without overstating causal interpretation.",
+  "access_right": "open",
+  "license": "cc-by-3.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "zero-dose immunisation",
+    "armed conflict",
+    "sub-Saharan Africa",
+    "Demographic and Health Surveys",
+    "Uppsala Conflict Data Program",
+    "evidence audit",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://dhsprogram.com/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://ucdp.uu.se/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    }
+  ]
+}
